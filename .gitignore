@@ -1,0 +1,12 @@
+# Kişisel veriler: asla commit etme
+profil/*
+!profil/profil.sablon.md
+veri/*
+!veri/basvurular.ornek.csv
+!veri/tur-raporlari/
+veri/tur-raporlari/*
+!veri/tur-raporlari/.gitkeep
+cv/
+*.pdf
+*.docx
+.claude/
